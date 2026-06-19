@@ -1,3 +1,7 @@
 projeto de controle de versões 
 aluno: natanael frança de lima
 curso: programador Fullstack
+cronograma:
+Levantamento de requisitos 
+Desenvolvimento
+Testes
